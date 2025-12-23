@@ -1,0 +1,6 @@
+student=input("student name")
+roll=int(input("enter student roll no."))
+marks=int (input("enter student marks"))
+print("student name",student )
+print("student roll no.",roll)
+print("student achived marks",marks)
